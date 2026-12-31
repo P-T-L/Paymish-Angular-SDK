@@ -52,6 +52,6 @@
     "ng-packagr": "^19.2.0",
     "rxjs": "^7.8.0",
     "typescript": "~5.8.0",
-    "vitest": "^3.0.0"
+    "vitest": "^5.1.2"
   }
 }
