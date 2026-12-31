@@ -1,0 +1,8 @@
+{
+  "name": "paymish-angular",
+  "version": "0.1.0",
+  "license": "ISC",
+  "sideEffects": false,
+  "dependencies": { "tslib": "^2.6.0" },
+  "peerDependencies": { "@angular/common": ">=19", "@angular/core": ">=19", "rxjs": "^7.0.0" }
+}

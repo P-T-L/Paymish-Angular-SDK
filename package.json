@@ -1,0 +1,57 @@
+{
+  "name": "paymish-angular",
+  "version": "0.1.0",
+  "description": "Take Paymish payments in an Angular app",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/fesm2022/paymish-angular.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "ng-packagr -p lib/ng-package.json",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/P-T-L/Paymish-Angular-SDK.git"
+  },
+  "homepage": "https://docs.paymish.com",
+  "keywords": [
+    "paymish",
+    "angular",
+    "payments",
+    "checkout"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "tslib": "^2.6.0"
+  },
+  "peerDependencies": {
+    "@angular/common": ">=19",
+    "@angular/core": ">=19",
+    "rxjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@angular/common": "^19.2.0",
+    "@angular/compiler": "^19.2.0",
+    "@angular/compiler-cli": "^19.2.0",
+    "@angular/core": "^19.2.0",
+    "@angular/platform-browser": "^19.2.0",
+    "@angular/platform-browser-dynamic": "^19.2.0",
+    "jsdom": "^25.0.0",
+    "ng-packagr": "^19.2.0",
+    "rxjs": "^7.8.0",
+    "typescript": "~5.8.0",
+    "vitest": "^3.0.0"
+  }
+}
